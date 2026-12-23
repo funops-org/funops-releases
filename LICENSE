@@ -1,0 +1,94 @@
+FunOps Lab Evaluation Licence, version 1.0
+Copyright (c) 2026 FunOps Labs. All rights reserved.
+
+This is not an open-source licence. No right is granted unless it is written here.
+
+"We" means the owner of the copyright in the Software, acting under the name FunOps Labs.
+"You" means the business, organisation or professional that uses the Software, and the person who
+accepts this licence for it. "Software" means the funops command, its guides, templates and scripts,
+the files it writes, and every copy, update or changed version of them.
+
+1. BUSINESS USE ONLY
+The Software is offered only to people acting for their trade, business or profession. Consumers get
+no licence. By accepting you confirm that you act for a business and may bind it.
+
+2. HOW THIS LICENCE STARTS
+You accept it when you type your agreement in the Software, or when you use the Software after you
+could read these terms. If you do not agree, do not use the Software and delete your copies.
+
+3. WHAT YOU MAY DO
+We give you a free, limited, non-exclusive, non-transferable and revocable right, without any right
+to sublicense, to:
+  a. install and run the Software on machines you control, only inside your own organisation, only to
+     evaluate it, for 90 days from your first install;
+  b. change the settings and files the Software writes, as far as that evaluation needs it; and
+  c. make the back-up copies that this use needs, with every notice kept in place.
+Any other use, including production use, paid use, or use after the 90 days, needs a written agreement
+signed by us first.
+
+4. WHAT YOU MAY NOT DO
+Except where section 5 applies, you may not, and may not let anyone else:
+  a. copy, publish, share, sell, rent, lend, sublicense or otherwise pass on the Software;
+  b. offer it, or its functions, to others as a service, or use it to run systems for others;
+  c. change, translate, adapt or build on the Software, or fix its errors, beyond section 3(b);
+  d. decompile, disassemble or otherwise reverse engineer it, or try to obtain its source code;
+  e. use it, or anything learned from it in breach of this licence, to make or improve a product or
+     service that competes with it;
+  f. use it to train, test or improve an artificial intelligence model, or copy or extract from it for
+     text and data mining. We expressly reserve these rights, including under Article 4(3) of
+     Directive (EU) 2019/790;
+  g. remove, hide or go around a notice, licence check or technical protection; or
+  h. use it against the law, including sanctions and export rules.
+
+5. RIGHTS THE LAW GIVES YOU
+This licence does not take away rights that a contract cannot remove. In particular, a lawful user may
+make a necessary back-up copy, may observe, study or test how the Software works while lawfully
+running it, and may decompile it only as far as is indispensable to make another program work with
+it, under Articles 5 and 6 of Directive 2009/24/EC and section 7B of the Cyprus Copyright and Related
+Rights Law 59/1976. Information obtained that way may be used only for the purpose the law allows.
+
+6. OWNERSHIP AND SECRETS
+The Software is licensed, not sold. We keep all rights in it, including copyright, trade secrets,
+names and logos. This licence gives you no right to our names or logos. Parts of the Software that are
+not publicly known are our trade secrets: keep them confidential and protect them with reasonable care.
+Your own data, your own applications and the facts about your systems stay yours.
+
+7. OPEN-SOURCE PARTS
+Open-source parts keep their own licences, listed in THIRD_PARTY_LICENSES.txt. Nothing here limits your
+rights under them or adds conditions to them.
+
+8. ENDING
+This licence ends by itself when the 90 days are over or when you break it. We may also end it at any
+time by written or published notice. When it ends you must stop using the Software and delete every
+copy, except what the law or an open-source licence lets you keep. You may first take out your own data.
+Sections 4 to 13 continue.
+
+9. NO WARRANTY
+The Software is an unfinished early version for testing. It is provided "as is" and "as available". As
+far as the law allows, we give no warranty of any kind, including about quality, fitness for a purpose,
+security, availability or non-infringement, and we owe no support or updates. Keep your own tested
+back-ups. Do not use the Software where a failure could injure people or cause serious damage.
+
+10. LIMIT OF LIABILITY
+As far as the law allows, we are not liable for lost profit, revenue, data, business or goodwill, or for
+indirect or consequential loss, and our total liability in connection with the Software is limited to
+EUR 100. Nothing in this licence limits or excludes liability for fraud, intent, gross negligence, death or
+personal injury, or any other liability that the law does not let us limit or exclude, including under
+product liability law.
+
+11. IF YOU BREAK THIS LICENCE
+Use outside this licence infringes our rights. We may ask a court for every remedy the law gives,
+including an order to stop, seizure or destruction of copies, damages and costs. You must compensate us
+for loss, including third-party claims, that your breach causes.
+
+12. LAW AND COURTS
+The law of the Republic of Cyprus applies, without its conflict-of-law rules and without the UN
+Convention on Contracts for the International Sale of Goods. The courts of the Republic of Cyprus have
+exclusive jurisdiction, but we may ask any competent court for urgent measures or to stop an
+infringement. Mandatory law that applies regardless of this choice stays in force.
+
+13. GENERAL
+This is the whole agreement about the Software unless we both sign another one. Changes to it must be in
+writing and signed by us. You may not transfer it. If we do not act on a breach at once, we do not give
+up the right to. If a term is invalid, it applies as far as the law allows and the rest stays in force.
+A new version of the Software may come with a new licence for that version. The English text decides.
